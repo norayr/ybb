@@ -1,0 +1,4 @@
+
+
+all:
+			fpc ybb.pas
