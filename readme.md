@@ -35,6 +35,7 @@ Currently, the bridge uses `avahi-publish-address` and `avahi-publish-service` t
 
 * Yggdrasil mesh network daemon (that is configured in a way you can see your contacts IPv6 addresses)
 * Avahi mDNS/DNS-SD daemon (`avahi-daemon` running)
+* avahi-utils (`apt install avahi-utils`)
 * Root access required for `avahi-publish` commands.
 * Any Bonjour client that listens on 5298 port (later we'll make the port configurable)
 
